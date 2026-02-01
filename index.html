@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="maquetado.css">
+    <title>Maquetado</title>
+</head>
+<body>
+    <header>
+        <img src="imgs/publicidad.gif">
+    </header>
+  <nav class="nav">
+    <ul class="barnav">
+        <li><a href="https://www.lanacion.com.ar/clima/" target="_blank">Capital Federal</a></li>
+        <li><a href="https://club.lanacion.com.ar/" target="_blank">CLUB LN</a></li>
+        <li><a href="https://suscripciones.lanacion.com.ar/" target="_blank">EN VIVO</a></li>
+        <li><a href="https://foodit.lanacion.com.ar/" target="_blank">FOODIT</a></li>
+        <li><a href="https://canchallena.lanacion.com.ar/" target="_blank">CANCHALLENA</a></li>
+        <li><a href="https://bonvivir.com/" target="_blank">BONVIVIR</a></li>
+        <li><a href="https://masmusica.lanacion.com.ar/" target="_blank">LN 104.9 + MUSICA</a></li>
+    </ul>
+</nav>
+
+    <nav class="btn">
+        <ul class="barrnav">
+            <a href="https://www.lanacion.com.ar/ultimas-noticias/"><b>SECCIONES</b></a>
+            <a href="https://www.lanacion.com.ar/" target="_blank"><img src="imgs/lanacion.png"></a>
+            <a href="https://login.lanacion.com.ar/u/login/identifier?state=hKFo2SAybWpWNXM4bU5aWGZydmVkeGVnaUJVa0FlZ1NLRWp4aaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIEFOQ1lwRVJEOXNRTUQ3R3ZGU0RGRXdZWkJIbnRKZzF0o2NpZNkgUDhNNndnU0pqVzNxWVR5cHhyR0ppOHZmMHVUVDNMT3c">INICIAR SESION</a>
+            <a href="https://suscripciones.lanacion.com.ar/suscribirme?callback=aHR0cHM6Ly93d3cubGFuYWNpb24uY29tLmFyLw==">SUSCRIPCION POR $700</a>
+        </ul>
+    </nav>
+
+
+    <nav class="button">
+        <ul class="barranav">
+            <a href="https://www.lanacion.com.ar/dolar-hoy/">Dólar oficial <b>$1462,75</b></a>
+            <a href="https://www.lanacion.com.ar/tema/dolar-blue-tid67294/">Dólar blue<b>$1425,00</b></a>
+            <a href="https://www.lanacion.com.ar/tema/dolar-tarjeta-tid50462/">Dólar tarjeta<b>$1901,58</b></a>
+            <a href="https://www.lanacion.com.ar/tema/dolar-mep/">Dólar MEP<b>$1463,32</b></a>
+            <a href="https://www.lanacion.com.ar/juegos/">LN juego</a>
+            <a href="https://www.lanacion.com.ar/suscriptores/">Suscriptores</a>
+            <a href="https://newsletter.lanacion.com.ar/?_ga=2.115587013.2111665650.1713785519-1414281100.1711030569">Newsletters</a>
+        </ul>
+    </nav>
+
+
+    <nav class="barra">
+        <ul class="barranave">
+            <a href="https://www.lanacion.com.ar/deportes/sorteo-del-mundial-que-equipos-le-pueden-tocar-a-la-seleccion-en-su-grupo-nid04122025/">El simulador del Mundial 2026</b></a>
+            <a href="https://www.lanacion.com.ar/tema/javier-milei-tid67207/">Javier Milei</a>
+            <a href="https://www.lanacion.com.ar/dolar-hoy/">Dolar Hoy</a>
+            <a href="https://www.lanacion.com.ar/tema/futbol-argentino-tid57505/">Fútbol argentino</a>
+    </nav>
+
+
+    <section class="banner">
+        <h1 class="title-banner"></h1>
+        <a href="https://www.lanacion.com.ar/" target="_blank" class="btn-banner">BOTON</a>
+    </section>
+
+    <section id="productos">
+        <article>
+            <img src="imgs/robot.jpg" alt="Asistente Robot">
+            <h2>Asistente Robot</h2>
+            <p>Asistente hogareño con inteligencia emocional y aprendizaje adaptativo.</p>
+            <a href="#!">Pre Venta</a>
+        </article>
+        <article>
+            <img src="imgs/espejo.jpg" alt="Espejo Smart">
+            <h2>Espejo Smart</h2>
+            <p>Interfase de ambiente que se integra con tu estilo de vida.</p>
+            <a href="#!">Saber mas</a>
+        </article>
+        <article>
+            <img src="imgs/lentes.jpg" alt="Anteojos ARt">
+            <h2>Anteojos ARt</h2>
+            <p>Anteojos con realidad aumentada y traducción instantánea.</p>
+            <a href="#!">saber mas</a>
+        </article>
+    </section>
+
+
+    <footer class="footer">
+          <div>
+            <a href="#!" target="_blank"><img src="imgs/x.png"></a>
+            <a href="#!" target="_blank"><img src="imgs/inst.png"></a>
+            <a href="#!" target="_blank"><img src="imgs/fcb.png"></a>
+            <a href="#!" target="_blank"><img src="imgs/tk.png"></a>
+            <a href="#!" target="_blank"><img src="imgs/yt.png"></a>
+        </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const botones = document.querySelectorAll('.btn-banner');
+        botones.forEach(boton => {
+            boton.addEventListener('click', function() {
+                window.location.href = 'https://www.lanacion.com.ar/';
+            });
+        });
+    });
+</script>
+
+</body>
+</html>

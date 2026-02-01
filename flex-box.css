@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    width: 765px;
+    margin: auto;
+    /* border: 2px solid hsl(128, 80%, 80%); */
+    background-color: hsl(240, 17%, 5%);
+
+font-family: "Roboto", sans-serif;
+color:#62C9EE;
+font-size: 24px;
+}
+
+#horizontal{
+    height: 400px;
+    background-color: hsl(240, 17%, 12%);
+    
+    display: flex;
+    /*distribucion en el eje x */
+    /* justify-content: start; /* predeterminado a la izquierda */
+    /* justify-content: end; /* a la derecha */
+    /* justify-content: center; */
+    justify-content: space-between;
+}
+/* desendencia: los articulos hijos del elemento con id horizontal */
+#horizontal article{
+    background-color: #ff0;   
+    border: 1px solid #000;
+    width: 104px;
+    height: 56px;
+
+}
+
+#contact{
+
+    margin-top: 24px;
+    background-color: #f25151;
+
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+#contact a{
+    color: #fff;
+    text-decoration: none; /* quitar subrayado */
+    font-style: 20px;
+}
+
+#contact a img{
+    width: 32px;
+    vertical-align: middle;
+}
